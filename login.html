@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="./CSS/login.css">
+    <link rel="icon" type="image/png" sizes="64x64" href="./Images/genfavicon-512.png">
+    <title>Travista - Login</title>
+</head>
+<body>
+<!-- Image and text -->
+    <nav class="navbar bg-body-tertiary">
+    <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+        <img src="./images/logo.png" alt="Logo" width="30" height="24" class="d-inline-block align-text-top">
+        Travista
+    </a>
+    </div>
+    </nav>
+    <div class="container">
+        <h2>Welcome to Travista</h2>
+        <div class="form" style="width: 50%; margin: 50px auto 0;">
+            <form action="index.html">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username">
+            <br><br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password">
+            <br><br>
+            <button class="loginBtn" type="submit">Login</button>
+            <p id="message"></p>
+            <p style="display: none; text-align: center;" id="message2">Wanna <a href="./signup.html" class="signupBtn">Signup?</a></p>
+            </form>
+        </div>
+    </div>
+    <script src="./js/CookiesLibrary.js"></script>
+    <script src="./js/login.js"></script>
+</body>
+</html>
